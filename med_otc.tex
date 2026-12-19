@@ -6,8 +6,9 @@
 \usepackage{graphicx}
 \usepackage{enumitem}
 \usepackage{xcolor}
+\usepackage{tikz}
 \usepackage{hyperref}
-\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,pdftitle={Over-the-Counter Medicines for Common Ailments: A Practical Guide to Safe Self-Care},pdfauthor={Chaman Singh Verma}}
 \setcounter{tocdepth}{1}
 
 \title{Over-the-Counter Medicines for Common Ailments\\\large A Practical Guide to Safe Self-Care}
@@ -16,13 +17,17 @@
 
 \newcommand{\warning}[1]{\par\smallskip\noindent\textbf{\textcolor{red!70!black}{Caution:}} #1\par\smallskip}
 \definecolor{coverbg}{RGB}{151,201,196}
+\definecolor{coverink}{RGB}{15,54,86}
 
 \begin{document}
 \frontmatter
 \newgeometry{margin=0pt}
 \pagecolor{coverbg}
 \thispagestyle{empty}
-\noindent\makebox[\paperwidth][c]{\includegraphics[height=\paperheight]{images/cover}}
+\begin{tikzpicture}[remember picture,overlay]
+  \node[anchor=center,inner sep=0] at (current page.center) {\includegraphics[height=\paperheight]{images/cover}};
+  \node[anchor=center,font=\Large\bfseries,text=coverink] at ([yshift=2.05in]current page.south) {Chaman Singh Verma};
+\end{tikzpicture}
 \clearpage
 \pagecolor{white}
 \restoregeometry
