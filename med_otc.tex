@@ -3,6 +3,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
 \usepackage{enumitem}
 \usepackage{xcolor}
 \usepackage{hyperref}
@@ -10,16 +11,28 @@
 \setcounter{tocdepth}{1}
 
 \title{Over-the-Counter Medicines for Common Ailments\\\large A Practical Guide to Safe Self-Care}
-\author{}
+\author{Chaman Singh Verma}
 \date{December 2026}
 
 \newcommand{\warning}[1]{\par\smallskip\noindent\textbf{\textcolor{red!70!black}{Caution:}} #1\par\smallskip}
+\definecolor{coverbg}{RGB}{151,201,196}
 
 \begin{document}
 \frontmatter
+\newgeometry{margin=0pt}
+\pagecolor{coverbg}
+\thispagestyle{empty}
+\noindent\makebox[\paperwidth][c]{\includegraphics[height=\paperheight]{images/cover}}
+\clearpage
+\pagecolor{white}
+\restoregeometry
 \maketitle
 
+\input{chapters/preface}
+\tableofcontents
+
 \chapter*{About This Guide}
+\addcontentsline{toc}{chapter}{About This Guide}
 This guide summarises non-prescription (over-the-counter, OTC) medicines commonly used for everyday ailments. It is written for general education and is \textbf{not} a substitute for professional medical advice, diagnosis, or treatment. Medicine availability, legal status, strengths, and labelling differ between countries; always read the product label and follow local regulations. When in doubt, ask a pharmacist or doctor.
 
 \paragraph{Names and spelling.} The book uses generic (non-proprietary) medicine names and British spelling (for example, paracetamol, diarrhoea, paediatric). In the United States, paracetamol is usually called acetaminophen. Brand names differ between countries and change over time; common examples are listed in Appendix~\ref{app:brand-names}. Always check the active ingredient on the label rather than relying on the brand name.
@@ -27,6 +40,7 @@ This guide summarises non-prescription (over-the-counter, OTC) medicines commonl
 \paragraph{Dosing and regional differences.} Doses shown in this book are general adult examples for education only. Product strengths and maximum daily doses vary by country and brand, so always follow the maximum stated on your own product label and do not exceed it. Children need age- and weight-appropriate doses, and some OTC products are age-restricted or kept behind the pharmacy counter. A glossary of medical terms is in Appendix~\ref{app:glossary}.
 
 \chapter*{General Safety Principles}
+\addcontentsline{toc}{chapter}{General Safety Principles}
 \begin{itemize}
   \item \textbf{Read the label every time.} Check the active ingredient, strength, dose, maximum daily dose, warnings, and expiry date. Always follow the maximum on your own product label; do not exceed it.
   \item \textbf{Avoid duplicate ingredients.} Many cold, flu, and pain products combine paracetamol with other drugs; taking two products can cause an accidental overdose.
@@ -39,6 +53,7 @@ This guide summarises non-prescription (over-the-counter, OTC) medicines commonl
 \warning{Children should not be given aspirin unless a doctor specifically prescribes it, because of the risk of Reye's syndrome. Cough and cold medicines are not recommended for young children without professional advice.}
 
 \chapter*{Finding the Right Chapter}
+\addcontentsline{toc}{chapter}{Finding the Right Chapter}
 \noindent Use this quick guide to find the chapter for a symptom or concern:
 \begin{itemize}
   \item \textbf{Headache, migraine, period pain, or general aches:} Chapters~\ref{ch:headache}, \ref{ch:pain-relief}, \ref{ch:menstrual-pain}, and \ref{ch:musculoskeletal}.
@@ -52,7 +67,6 @@ This guide summarises non-prescription (over-the-counter, OTC) medicines commonl
   \item \textbf{Brand examples and medical terms:} Appendix~\ref{app:brand-names} and Appendix~\ref{app:glossary}.
 \end{itemize}
 
-\tableofcontents
 \mainmatter
 
 \part{Pain, Fever, and General Symptom Relief}
