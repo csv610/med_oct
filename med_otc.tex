@@ -1,0 +1,126 @@
+\documentclass[11pt,oneside]{book}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\setcounter{tocdepth}{1}
+
+\title{Over-the-Counter Medicines for Common Ailments\\\large A Practical Guide to Safe Self-Care}
+\author{}
+\date{December 2026}
+
+\newcommand{\warning}[1]{\par\smallskip\noindent\textbf{\textcolor{red!70!black}{Caution:}} #1\par\smallskip}
+
+\begin{document}
+\frontmatter
+\maketitle
+
+\chapter*{About This Guide}
+This guide summarises non-prescription (over-the-counter, OTC) medicines commonly used for everyday ailments. It is written for general education and is \textbf{not} a substitute for professional medical advice, diagnosis, or treatment. Medicine availability, legal status, strengths, and labelling differ between countries; always read the product label and follow local regulations. When in doubt, ask a pharmacist or doctor.
+
+\paragraph{Names and spelling.} The book uses generic (non-proprietary) medicine names and British spelling (for example, paracetamol, diarrhoea, paediatric). In the United States, paracetamol is usually called acetaminophen. Brand names differ between countries and change over time; common examples are listed in Appendix~\ref{app:brand-names}. Always check the active ingredient on the label rather than relying on the brand name.
+
+\paragraph{Dosing and regional differences.} Doses shown in this book are general adult examples for education only. Product strengths and maximum daily doses vary by country and brand, so always follow the maximum stated on your own product label and do not exceed it. Children need age- and weight-appropriate doses, and some OTC products are age-restricted or kept behind the pharmacy counter. A glossary of medical terms is in Appendix~\ref{app:glossary}.
+
+\chapter*{General Safety Principles}
+\begin{itemize}
+  \item \textbf{Read the label every time.} Check the active ingredient, strength, dose, maximum daily dose, warnings, and expiry date. Always follow the maximum on your own product label; do not exceed it.
+  \item \textbf{Avoid duplicate ingredients.} Many cold, flu, and pain products combine paracetamol with other drugs; taking two products can cause an accidental overdose.
+  \item \textbf{Use one medicine at a time when possible.} Choose a single-ingredient product for a single symptom unless a combination is specifically appropriate.
+  \item \textbf{Respect duration limits.} OTC medicines are intended for short-term relief. Persistent, worsening, or recurrent symptoms need medical assessment.
+  \item \textbf{Ask before use} if you are pregnant or breastfeeding, giving medicine to a child, older, have kidney or liver disease, stomach ulcers, asthma, heart disease, high blood pressure, glaucoma, or take prescription medicines (especially blood thinners).
+  \item \textbf{Know the red flags.} Seek urgent care for severe or sudden symptoms, breathing difficulty, chest pain, fainting, confusion, stiff neck with fever, uncontrolled bleeding, or a rapidly worsening illness.
+\end{itemize}
+
+\warning{Children should not be given aspirin unless a doctor specifically prescribes it, because of the risk of Reye's syndrome. Cough and cold medicines are not recommended for young children without professional advice.}
+
+\chapter*{Finding the Right Chapter}
+\noindent Use this quick guide to find the chapter for a symptom or concern:
+\begin{itemize}
+  \item \textbf{Headache, migraine, period pain, or general aches:} Chapters~\ref{ch:headache}, \ref{ch:pain-relief}, \ref{ch:menstrual-pain}, and \ref{ch:musculoskeletal}.
+  \item \textbf{Fever, cold, sinus congestion, cough, sore throat, allergies, or ear problems:} Chapters~\ref{ch:fever}, \ref{ch:cold}, \ref{ch:sinus}, \ref{ch:cough}, \ref{ch:sore-throat}, \ref{ch:allergy}, and \ref{ch:ear-care}.
+  \item \textbf{Heartburn, indigestion, diarrhoea, vomiting, motion sickness, constipation, or piles:} Chapters~\ref{ch:digestive-concerns}, \ref{ch:heartburn}, \ref{ch:diarrhoea}, \ref{ch:vomiting}, \ref{ch:motion-sickness}, \ref{ch:constipation}, and~\ref{ch:hemorrhoids}.
+  \item \textbf{Burning urination, vaginal itching, contraception, or menstrual problems:} Chapters~\ref{ch:urinary-pain}, \ref{ch:vaginal-itching}, \ref{ch:contraception}, and \ref{ch:menstrual-pain}.
+  \item \textbf{Muscle or joint pain, bone health, or vitamins:} Chapters~\ref{ch:musculoskeletal}, \ref{ch:bone-joint-health}, and \ref{ch:vitamins}.
+  \item \textbf{Rashes, dry skin, itching, burns, eczema, acne, fungal infections, cold sores, warts, sunburn, hair loss, or body odour:} Chapters~\ref{ch:skin-care}, \ref{ch:skin-itching}, \ref{ch:skin}, \ref{ch:cold-sores-warts}, \ref{ch:sun-care}, \ref{ch:hair-loss}, and \ref{ch:body-odor}.
+  \item \textbf{Eye problems, toothache, mouth ulcers, or teething:} Chapters~\ref{ch:eye-care} and \ref{ch:oral-dental-care}.
+  \item \textbf{Sleep problems, quitting smoking, first aid, home tests, or monitoring devices:} Chapters~\ref{ch:sleep-insomnia}, \ref{ch:smoking-cessation}, \ref{ch:first-aid-wound-care}, and \ref{ch:home-health-monitoring}.
+  \item \textbf{Brand examples and medical terms:} Appendix~\ref{app:brand-names} and Appendix~\ref{app:glossary}.
+\end{itemize}
+
+\tableofcontents
+\mainmatter
+
+\part{Pain, Fever, and General Symptom Relief}
+\input{chapters/headache}
+\input{chapters/pain_relief}
+\input{chapters/fever}
+\input{chapters/sleep_and_insomnia}
+
+\part{Respiratory, Allergy, Ear, Nose, and Throat}
+\input{chapters/cold}
+\input{chapters/sinus}
+\input{chapters/cough}
+\input{chapters/sore_throat}
+\input{chapters/allergies}
+\input{chapters/ear_care}
+
+\part{Digestive Health}
+\input{chapters/digestive_concerns}
+\input{chapters/heartburn_and_indigestion}
+\input{chapters/diarrhoea}
+\input{chapters/vomiting}
+\input{chapters/motion_sickness}
+\input{chapters/constipation}
+\input{chapters/hemorrhoids}
+
+\part{Urinary, Menstrual, and Sexual Health}
+\input{chapters/urinary_pain}
+\input{chapters/menstrual_pain}
+\input{chapters/vaginal_itching}
+\input{chapters/contraception}
+
+\part{Muscles, Bones, and Nutrition}
+\input{chapters/muscle_and_joint_pain}
+\input{chapters/bone_and_joint_health}
+\input{chapters/vitamins}
+
+\part{Skin, Hair, and Sun Care}
+\input{chapters/minor_skin_problems}
+\input{chapters/skin_care}
+\input{chapters/skin_itching}
+\input{chapters/cold_sores_and_warts}
+\input{chapters/sun_care}
+\input{chapters/hair_loss}
+\input{chapters/body_odor}
+
+\part{Eyes and Oral Care}
+\input{chapters/eye_care}
+\input{chapters/oral_and_dental_care}
+
+\part{First Aid, Smoking Cessation, and Home Health}
+\input{chapters/first_aid_and_wound_care}
+\input{chapters/smoking_cessation}
+\input{chapters/home_health_monitoring}
+
+\appendix
+\input{chapters/quick_reference}
+\input{chapters/appendix_brand_names}
+\input{chapters/appendix_glossary}
+
+\backmatter
+\chapter*{Further Reading}
+\begin{itemize}
+  \item National Institute for Health and Care Excellence (NICE), \emph{Headaches in over 12s: diagnosis and management}, Clinical guideline CG150. \url{https://www.nice.org.uk/guidance/cg150}
+  \item NHS, \emph{Medicines and treatments}. \url{https://www.nhs.uk/medicines/}
+  \item World Health Organization, \emph{Oral rehydration salts: production of the new ORS}. \url{https://iris.who.int/bitstream/handle/10665/69227/1/WHO_FCH_CAH_06.1.pdf}
+  \item US Food and Drug Administration, \emph{Over-the-Counter Medicines}. \url{https://www.fda.gov/drugs/buying-using-medicine-safely/over-counter-medicines}
+\end{itemize}
+
+\noindent\textit{Disclaimer: This document is for general informational purposes only and does not constitute medical advice. Always consult a qualified healthcare professional for diagnosis and treatment, and follow local laws and product labelling regarding OTC medicines.}
+
+\end{document}
